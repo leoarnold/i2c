@@ -6,6 +6,7 @@
 # License Version 2.
 # 
 
+require 'fake_file.rb'
 require 'i2c/i2c.rb'
 require 'i2c/backends/i2c-dev.rb'
 require 'i2c/drivers/mcp230xx.rb'

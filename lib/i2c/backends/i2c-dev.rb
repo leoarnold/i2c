@@ -98,7 +98,7 @@ module I2C
 		def initialize(device_path)
 			@comsMutex = Mutex.new();
 
-			@device = File.new(device_path, 'r+')
+			@device = FakeFile.new(device_path, 'r+')
 			# change the sys* functions of the file object to meet our requirements
 			class << @device
 				alias :syswrite_orig :syswrite
